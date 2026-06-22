@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en">                                
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robotech Automation - Inspiring Technology Education</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Rethink Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-gradient {
+            background-image: linear-gradient(45deg, rgb(97, 69, 255), rgb(186, 157, 255));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .bg-gradient-hero {
+            background: linear-gradient(to bottom, rgba(10, 6, 24, 0.1), rgba(10, 6, 24, 0.4), rgba(10, 6, 24, 1));
+        }
+        .card-shadow {
+            box-shadow: 0 18px 40px -15px rgba(97, 69, 255, 0.22);
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="font-sans bg-[#0A0618] text-white antialiased">
+
+    <!-- Navigation -->
+    <nav class="absolute top-0 left-0 right-0 z-50 py-6">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex flex-col">
+                    <span class="text-2xl font-bold tracking-tight text-purple-500">ROBOTECH AUTOMATION</span>
+                    <span class="text-xs tracking-widest text-orange-500">INSPIRING TECHNOLOGY</span>
+                    <span class="text-xs font-bold tracking-widest text-green-500">EDUCATION, RESEARCH AND TRAINING</span>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#about" class="text-[#B8B1D8] hover:text-white transition-colors duration-150 font-medium">About Us</a>
+                    <a href="#courses" class="text-[#B8B1D8] hover:text-white transition-colors duration-150 font-medium">Courses</a>
+                    <a href="#lab" class="text-[#B8B1D8] hover:text-white transition-colors duration-150 font-medium">Lab</a>
+                    <a href="#gallery" class="text-[#B8B1D8] hover:text-white transition-colors duration-150 font-medium">Gallery</a>
+                    <a href="#contact" class="text-[#B8B1D8] hover:text-white transition-colors duration-150 font-medium">Contact</a>
+                    <a href="#enroll" class="bg-[#6145FF] hover:bg-[#5035e4] transition-all duration-150 py-3 px-6 rounded-full font-semibold text-white">
+                        Enroll Now
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-white" onclick="toggleMobileMenu()">
+                    <span class="iconify w-8 h-8" data-icon="lucide:menu"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-[#0A0618]/95 backdrop-blur-xl mt-4 mx-6 rounded-2xl p-6 border border-[rgba(151,133,255,0.1)]">
+            <div class="flex flex-col gap-4">
+                <a href="#about" class="text-[#B8B1D8] hover:text-white transition-colors py-2">About Us</a>
+                <a href="#courses" class="text-[#B8B1D8] hover:text-white transition-colors py-2">Courses</a>
+                <a href="#lab" class="text-[#B8B1D8] hover:text-white transition-colors py-2">Lab</a>
+                <a href="#gallery" class="text-[#B8B1D8] hover:text-white transition-colors py-2">Gallery</a>
+                <a href="#contact" class="text-[#B8B1D8] hover:text-white transition-colors py-2">Contact</a>
+                <a href="#enroll" class="bg-[#6145FF] hover:bg-[#5035e4] transition-all py-3 px-6 rounded-full font-semibold text-center mt-2">
+                    Enroll Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center">
+        <div class="absolute inset-0">
+            <!-- Updated with 111.jpg: Girl with safety goggles operating mechanical device -->
+            <img src="https://z-cdn-media.chatglm.cn/files/0516ce13-71d4-4e4f-a4ca-fca51c3a835e.jpg?auth_key=1873343755-66e1b894aa174688bca754a3cdb52784-0-f98165ae6cff581b82b2e8cec3350a52" alt="Girl with safety goggles operating mechanical device" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-hero"></div>
+        </div>
+        
+        <div class="relative max-w-[1346px] mx-auto px-6 pt-32 pb-20">
+            <div class="max-w-4xl">
+                <span class="inline-block bg-[#6145FF]/20 border border-[#6145FF]/30 rounded-full px-4 py-2 text-sm font-medium text-[#B8B1D8] mb-6">
+                    EDUCATION, RESEARCH AND TRAINING
+                </span>
+                <h1 class="text-4xl md:text-5xl lg:text-7xl font-semibold leading-[1.1] tracking-tight mb-6">
+                    Learn <span class="text-gradient">Robotics & IoT</span><br>
+                    From Scratch
+                </h1>
+                <p class="text-lg md:text-xl text-[#B8B1D8] leading-relaxed max-w-2xl mb-10">
+                    Build the Future Today — Hands-on practical training for school and college students with real hardware, industry-standard tools, and expert mentorship
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#enroll" class="bg-[#6145FF] hover:bg-[#5035e4] transition-all duration-150 py-4 px-10 rounded-full font-semibold text-center shadow-lg">
+                        Enroll Now
+                    </a>
+                    <a href="#contact" class="border border-[rgba(151,133,255,0.3)] hover:bg-[#6145FF]/10 hover:border-[#6145FF] transition-all duration-150 py-4 px-10 rounded-full font-semibold text-center backdrop-blur-sm">
+                        Book Free Demo Class
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="bg-[#0A0618] py-16 border-y border-[rgba(151,133,255,0.1)]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-gradient mb-2">500+</div>
+                    <p class="text-[#B8B1D8] font-medium">Students Trained</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-gradient mb-2">100+</div>
+                    <p class="text-[#B8B1D8] font-medium">Projects Completed</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-gradient mb-2">100%</div>
+                    <p class="text-[#B8B1D8] font-medium">Practical Learning</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl md:text-5xl font-bold text-gradient mb-2">15+</div>
+                    <p class="text-[#B8B1D8] font-medium">Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-[#0A0618]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">About Robotech Automation</span>
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight mb-6">
+                        Inspiring the Next Generation of <span class="text-gradient">Innovators</span>
+                    </h2>
+                    <p class="text-[#B8B1D8] leading-relaxed mb-6">
+                        At Robotech Automation, we believe in inspiring the next generation of innovators through hands-on, practical learning. Our mission is to make Robotics and IoT education accessible, engaging, and fun for students from standard 4th to college level.
+                    </p>
+                    <p class="text-[#B8B1D8] leading-relaxed mb-6">
+                        We focus on teaching fundamental concepts from the very basics, ensuring every student builds a strong foundation. Our curriculum emphasizes real hardware experience, teamwork, creativity, and problem-solving skills that prepare students for the future of technology.
+                    </p>
+                    <p class="text-[#B8B1D8] leading-relaxed mb-8">
+                        With industry-standard tools, small batch sizes, and expert mentorship, we create an environment where curiosity meets innovation. Every student gets the opportunity to work on real projects, from simple circuits to advanced IoT systems.
+                    </p>
+                    
+                    <!-- Feature Cards -->
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-2xl p-5">
+                            <div class="w-12 h-12 bg-[#6145FF]/20 rounded-xl flex items-center justify-center mb-4">
+                                <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:lightbulb"></span>
+                            </div>
+                            <h4 class="font-semibold text-lg mb-2">Innovation First</h4>
+                            <p class="text-[#B8B1D8] text-sm">Encouraging creative thinking and problem-solving</p>
+                        </div>
+                        <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-2xl p-5">
+                            <div class="w-12 h-12 bg-[#6145FF]/20 rounded-xl flex items-center justify-center mb-4">
+                                <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:users"></span>
+                            </div>
+                            <h4 class="font-semibold text-lg mb-2">Team Learning</h4>
+                            <p class="text-[#B8B1D8] text-sm">Collaborative projects and peer support</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <!-- Replaced with 7.jpg: Students working on robotics projects -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/a629de4e-3d52-49f2-b765-c76daae91b4a.jpg?auth_key=1873342404-1119020ce7994fb49f89f75e354dad13-0-413ad90ddeafb91ae0a28b97ae4e1c60" alt="Students working on robotics projects" class="rounded-[2.5rem] border border-[rgba(151,133,255,0.2)] shadow-2xl">
+                    <!-- Option "15+ years of experience" deleted as requested -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-24 bg-[#F8F6FF]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">Our Courses</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-[#0D0C54] mb-6">
+                    Comprehensive Training Programs
+                </h2>
+                <p class="text-[#40406A] leading-relaxed">
+                    Designed for different skill levels and learning goals
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Course 1 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6 hover:shadow-xl transition-shadow duration-300">
+                    <span class="inline-block bg-[#6145FF]/10 text-[#6145FF] text-xs font-bold px-3 py-1 rounded-full mb-4">School Level (Std 4-12)</span>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-3">Robotics for Beginners</h3>
+                    <p class="text-[#40406A] text-sm mb-4">Start your robotics journey with fundamental concepts, basic electronics, and simple robot building.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Basic Electronics
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Simple Circuits
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Motor Control
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Sensor Integration
+                        </li>
+                    </ul>
+                    <a href="#enroll" class="text-[#6145FF] font-semibold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                        Learn More <span class="iconify w-4 h-4" data-icon="lucide:arrow-right"></span>
+                    </a>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6 hover:shadow-xl transition-shadow duration-300">
+                    <span class="inline-block bg-[#6145FF]/10 text-[#6145FF] text-xs font-bold px-3 py-1 rounded-full mb-4">School & College Level</span>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-3">Advanced Robotics & Automation</h3>
+                    <p class="text-[#40406A] text-sm mb-4">Master complex robotics systems, automation techniques, and advanced programming.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Advanced Programming
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Automation Systems
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Complex Mechanisms
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            AI Integration
+                        </li>
+                    </ul>
+                    <a href="#enroll" class="text-[#6145FF] font-semibold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                        Learn More <span class="iconify w-4 h-4" data-icon="lucide:arrow-right"></span>
+                    </a>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6 hover:shadow-xl transition-shadow duration-300">
+                    <span class="inline-block bg-[#6145FF]/10 text-[#6145FF] text-xs font-bold px-3 py-1 rounded-full mb-4">All Levels</span>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-3">IoT with Arduino & ESP</h3>
+                    <p class="text-[#40406A] text-sm mb-4">Learn Internet of Things with Arduino UNO, NANO, ESP8266, WEMOS, ESP32, and STM32.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Arduino Programming
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            ESP32 Projects
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Cloud Integration
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Smart Devices
+                        </li>
+                    </ul>
+                    <a href="#enroll" class="text-[#6145FF] font-semibold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                        Learn More <span class="iconify w-4 h-4" data-icon="lucide:arrow-right"></span>
+                    </a>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6 hover:shadow-xl transition-shadow duration-300">
+                    <span class="inline-block bg-[#6145FF]/10 text-[#6145FF] text-xs font-bold px-3 py-1 rounded-full mb-4">Intermediate to Advanced</span>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-3">Sensors & Embedded Systems</h3>
+                    <p class="text-[#40406A] text-sm mb-4">Dive deep into sensor technology, embedded programming, and smart project development.</p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Sensor Technology
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Embedded C/C++
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Data Processing
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-[#6145FF]" data-icon="lucide:check"></span>
+                            Smart Projects
+                        </li>
+                    </ul>
+                    <a href="#enroll" class="text-[#6145FF] font-semibold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                        Learn More <span class="iconify w-4 h-4" data-icon="lucide:arrow-right"></span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Course Overview -->
+            <div class="mt-16 bg-white rounded-[2rem] border border-[rgba(151,133,255,0.2)] overflow-hidden">
+                <div class="grid lg:grid-cols-2">
+                    <div class="p-10">
+                        <h3 class="text-2xl font-semibold text-[#0D0C54] mb-4">Sensors & Embedded Systems - Course Overview</h3>
+                        <p class="text-[#40406A] mb-6">
+                            Master the art of embedded systems development with comprehensive training in sensor interfacing, data acquisition, and embedded programming. This course bridges the gap between electronics and software engineering.
+                        </p>
+                        
+                        <div class="grid sm:grid-cols-2 gap-4 mb-8">
+                            <div class="bg-[#F8F6FF] rounded-xl p-4">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="iconify w-5 h-5 text-[#6145FF]" data-icon="lucide:clock"></span>
+                                    <span class="font-semibold text-[#0D0C54]">Duration</span>
+                                </div>
+                                <p class="text-[#40406A] text-sm">6-8 months</p>
+                            </div>
+                            <div class="bg-[#F8F6FF] rounded-xl p-4">
+                                <div class="flex items-center gap-2 mb-2">
+                                    <span class="iconify w-5 h-5 text-[#6145FF]" data-icon="lucide:calendar"></span>
+                                    <span class="font-semibold text-[#0D0C54]">Class Format</span>
+                                </div>
+                                <p class="text-[#40406A] text-sm">Weekly 3-hour sessions</p>
+                            </div>
+                        </div>
+
+                        <h4 class="font-semibold text-[#0D0C54] mb-3">What You'll Learn</h4>
+                        <div class="grid sm:grid-cols-2 gap-2 mb-6">
+                            <div class="flex items-center gap-2 text-sm text-[#40406A]">
+                                <span class="iconify w-4 h-4 text-green-500" data-icon="lucide:check-circle"></span>
+                                20+ different sensor types
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-[#40406A]">
+                                <span class="iconify w-4 h-4 text-green-500" data-icon="lucide:check-circle"></span>
+                                Signal processing
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-[#40406A]">
+                                <span class="iconify w-4 h-4 text-green-500" data-icon="lucide:check-circle"></span>
+                                I2C, SPI, UART protocols
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-[#40406A]">
+                                <span class="iconify w-4 h-4 text-green-500" data-icon="lucide:check-circle"></span>
+                                Embedded C/C++
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-[#40406A]">
+                                <span class="iconify w-4 h-4 text-green-500" data-icon="lucide:check-circle"></span>
+                                Real-time OS (RTOS)
+                            </div>
+                            <div class="flex items-center gap-2 text-sm text-[#40406A]">
+                                <span class="iconify w-4 h-4 text-green-500" data-icon="lucide:check-circle"></span>
+                                PCB design basics
+                            </div>
+                        </div>
+
+                        <a href="#enroll" class="inline-flex items-center gap-2 bg-[#6145FF] hover:bg-[#5035e4] text-white py-3 px-8 rounded-full font-semibold transition-all">
+                            Enroll Now <span class="iconify w-4 h-4" data-icon="lucide:arrow-right"></span>
+                        </a>
+                    </div>
+                    <div class="relative min-h-[400px] lg:min-h-full">
+                        <!-- Replaced with 8.jpg: IoT project assembly -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/dc60b539-293f-4621-97af-81b0f56c5704.jpg?auth_key=1873342404-326adba72f834d11af29b6210e78abf1-0-5d15d6bd7dd19235699ba3227bcbfdb2" alt="IoT project assembly" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-r from-white to-transparent lg:from-white/0"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-[#0A0618]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">Why Choose Us</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight mb-6">
+                    What Makes <span class="text-gradient">Robotech Automation</span> the Best Choice
+                </h2>
+                <p class="text-[#B8B1D8] leading-relaxed">
+                    For robotics and IoT education
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-3xl p-8 hover:translate-y-[-4px] transition-transform duration-300">
+                    <div class="w-14 h-14 bg-[#6145FF]/20 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="iconify w-7 h-7 text-[#6145FF]" data-icon="lucide:cpu"></span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">100% Practical Learning</h3>
+                    <p class="text-[#B8B1D8]">Every session is hands-on with real hardware and components. No boring theory-only classes.</p>
+                </div>
+
+                <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-3xl p-8 hover:translate-y-[-4px] transition-transform duration-300">
+                    <div class="w-14 h-14 bg-[#6145FF]/20 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="iconify w-7 h-7 text-[#6145FF]" data-icon="lucide:users-2"></span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Small Batch Size</h3>
+                    <p class="text-[#B8B1D8]">Limited students per batch ensure personalized attention and better learning outcomes.</p>
+                </div>
+
+                <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-3xl p-8 hover:translate-y-[-4px] transition-transform duration-300">
+                    <div class="w-14 h-14 bg-[#6145FF]/20 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="iconify w-7 h-7 text-[#6145FF]" data-icon="lucide:wrench"></span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Industry-Standard Tools</h3>
+                    <p class="text-[#B8B1D8]">Learn with professional equipment including multimeters, oscilloscopes, and soldering stations.</p>
+                </div>
+
+                <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-3xl p-8 hover:translate-y-[-4px] transition-transform duration-300">
+                    <div class="w-14 h-14 bg-[#6145FF]/20 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="iconify w-7 h-7 text-[#6145FF]" data-icon="lucide:graduation-cap"></span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">School & College Friendly</h3>
+                    <p class="text-[#B8B1D8]">Curriculum designed to complement academic learning and enhance practical skills.</p>
+                </div>
+
+                <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-3xl p-8 hover:translate-y-[-4px] transition-transform duration-300">
+                    <div class="w-14 h-14 bg-[#6145FF]/20 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="iconify w-7 h-7 text-[#6145FF]" data-icon="lucide:award"></span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Certification & Support</h3>
+                    <p class="text-[#B8B1D8]">Receive certificates upon completion and ongoing project guidance and mentorship.</p>
+                </div>
+
+                <div class="bg-[#9D9DFF]/5 border border-[rgba(151,133,255,0.2)] rounded-3xl p-8 hover:translate-y-[-4px] transition-transform duration-300">
+                    <div class="w-14 h-14 bg-[#6145FF]/20 rounded-2xl flex items-center justify-center mb-6">
+                        <span class="iconify w-7 h-7 text-[#6145FF]" data-icon="lucide:sparkles"></span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Innovation Focused</h3>
+                    <p class="text-[#B8B1D8]">Encourage creativity, problem-solving, and out-of-the-box thinking in every project.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lab Section -->
+    <section id="lab" class="py-24 bg-[#F8F6FF]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">Practical Lab Experience</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-[#0D0C54] mb-6">
+                    Industry-Standard Tools & Equipment
+                </h2>
+                <p class="text-[#40406A] leading-relaxed">
+                    Our lab is equipped with professional-grade tools and equipment that students will encounter in real-world engineering environments.
+                </p>
+            </div>
+
+            <!-- Equipment Grid -->
+            <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-4 mb-12">
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:circuit-board"></span>
+                    </div>
+                    <h4 class="font-semibold text-[#0D0C54] text-sm mb-1">Arduino & ESP Boards</h4>
+                    <p class="text-[#40406A] text-xs">UNO, NANO, ESP8266, ESP32, STM32</p>
+                </div>
+
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:thermometer"></span>
+                    </div>
+                    <h4 class="font-semibold text-[#0D0C54] text-sm mb-1">Sensors & Modules</h4>
+                    <p class="text-[#40406A] text-xs">Temperature, motion, ultrasonic</p>
+                </div>
+
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:gauge"></span>
+                    </div>
+                    <h4 class="font-semibold text-[#0D0C54] text-sm mb-1">Multimeters</h4>
+                    <p class="text-[#40406A] text-xs">Digital multimeters for testing</p>
+                </div>
+
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:activity"></span>
+                    </div>
+                    <h4 class="font-semibold text-[#0D0C54] text-sm mb-1">Oscilloscopes</h4>
+                    <p class="text-[#40406A] text-xs">Signal analysis tools</p>
+                </div>
+
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:battery-charging"></span>
+                    </div>
+                    <h4 class="font-semibold text-[#0D0C54] text-sm mb-1">Power Supplies</h4>
+                    <p class="text-[#40406A] text-xs">Variable DC power sources</p>
+                </div>
+
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6 text-center hover:shadow-lg transition-shadow">
+                    <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center mx-auto mb-3">
+                        <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:flame"></span>
+                    </div>
+                    <h4 class="font-semibold text-[#0D0C54] text-sm mb-1">Soldering Stations</h4>
+                    <p class="text-[#40406A] text-xs">Professional equipment</p>
+                </div>
+            </div>
+
+            <!-- Lab Stats -->
+            <div class="bg-[#0D0C54] rounded-[2rem] p-10 md:p-16">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-semibold mb-6">Real Hardware, Real Learning</h3>
+                        <p class="text-[#B8B1D8] leading-relaxed mb-8">
+                            Every student gets hands-on experience with actual components, sensors, and microcontrollers. We believe in learning by doing, not just watching demonstrations.
+                        </p>
+                        <div class="grid grid-cols-3 gap-6">
+                            <div>
+                                <div class="text-3xl font-bold text-gradient mb-1">50+</div>
+                                <p class="text-[#B8B1D8] text-sm">Types of Sensors</p>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-gradient mb-1">100+</div>
+                                <p class="text-[#B8B1D8] text-sm">Components Available</p>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-gradient mb-1">20+</div>
+                                <p class="text-[#B8B1D8] text-sm">Testing Instruments</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Replaced with 4.jpg: Electronic lab scene -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/c04421b9-287d-4f37-8fcf-230a4696aaf5.jpg?auth_key=1873342404-b2459d0f93514acb86b6c7bccb4ed044-0-02f5caca9bfa1413b6ba654a6c500357" alt="Lab equipment" class="rounded-2xl w-full h-48 object-cover">
+                        <!-- Replaced with 10.jpg: Testing and measuring -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/4f829a5e-b42c-4b93-9b38-f36bba94f6f2.jpg?auth_key=1873342404-6aa65c67a94e4b8d98bb026a0eef9683-0-bc917b7752dd85c1f88e3d2e7e74c0d3" alt="Testing equipment" class="rounded-2xl w-full h-48 object-cover">
+                        <!-- Replaced with 11.jpg: Electronic experiment -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/0616ab69-4202-4fe8-a928-d7c41369fbb8.jpg?auth_key=1873342404-da7775fed276469cb8edcd17b2ec07f4-0-872a1fe6e34fc60190e9a3990d87a01f" alt="Soldering and testing" class="rounded-2xl w-full h-48 object-cover">
+                        <!-- Replaced with 3.jpg: Operating smart car -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/892c04ea-656c-4152-839a-0762d4b0e70e.jpg?auth_key=1873342404-c80efe1183784e86b563db358b3f0d93-0-aa2ebddd7db12ae05da31a0f930464a3" alt="Students working with equipment" class="rounded-2xl w-full h-48 object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-[#0A0618]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">Gallery</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight mb-6">
+                    Glimpses of Learning, Building & <span class="text-gradient">Innovating</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <!-- 7.jpg: Students working on robotics projects -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/b18a7a9d-6375-43e4-bffa-f9c3aa6f2d55.jpg?auth_key=1873342404-39d7513b1c6043e4bc0ebc8d2cf90fd0-0-1a050b934c42dc994b1f795eebc26e1e" alt="Students working on robotics projects" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Students Working on Robotics Projects</h4>
+                        <p class="text-[#B8B1D8] text-sm">Young learners collaborating on robot assembly with Arduino boards</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <!-- 8.jpg: IoT project assembly -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/dc60b539-293f-4621-97af-81b0f56c5704.jpg?auth_key=1873342404-326adba72f834d11af29b6210e78abf1-0-5d15d6bd7dd19235699ba3227bcbfdb2" alt="IoT project assembly" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">IoT Project Assembly</h4>
+                        <p class="text-[#B8B1D8] text-sm">Hands-on IoT development using ESP32 microcontrollers</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <!-- 9.jpg: Mentor guiding students -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/6bda7b50-20bf-4e21-bac9-95d4bf9074cd.jpg?auth_key=1873342404-7e343f020c1b4df4ae4f17b18881f8a7-0-833231cadca614faed09b7531367046d" alt="Mentor guiding students" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Mentor Guiding Students</h4>
+                        <p class="text-[#B8B1D8] text-sm">Expert mentors providing personalized guidance</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <!-- 10.jpg: Testing and measuring -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/4f829a5e-b42c-4b93-9b38-f36bba94f6f2.jpg?auth_key=1873342404-6aa65c67a94e4b8d98bb026a0eef9683-0-bc917b7752dd85c1f88e3d2e7e74c0d3" alt="Testing and measuring" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Testing & Measuring</h4>
+                        <p class="text-[#B8B1D8] text-sm">Professional testing techniques with multimeters</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <!-- 3.jpg: Operating smart car -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/892c04ea-656c-4152-839a-0762d4b0e70e.jpg?auth_key=1873342404-c80efe1183784e86b563db358b3f0d93-0-aa2ebddd7db12ae05da31a0f930464a3" alt="Completed projects" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Completed Projects</h4>
+                        <p class="text-[#B8B1D8] text-sm">Showcase of impressive student projects including robots</p>
+                    </div>
+                </div>
+
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <!-- 14.jpg: Student success -->
+                    <img src="https://z-cdn-media.chatglm.cn/files/2b8337eb-9d16-4581-9931-8caabb10a28f.jpg?auth_key=1873342404-cf559beb51964c6ba525ffbe9be18957-0-bf92040093d98364f28cdba447248251" alt="Student success" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Student Success</h4>
+                        <p class="text-[#B8B1D8] text-sm">Celebrating achievements as students demonstrate robots</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Contents by Standard -->
+    <section class="py-24 bg-[#F8F6FF]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">Course Contents by Standard</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-[#0D0C54] mb-6">
+                    Age-Appropriate Curriculum
+                </h2>
+                <p class="text-[#40406A] leading-relaxed">
+                    Designed for progressive learning
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Standard 4-6 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6">
+                    <div class="inline-block bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full mb-4">Foundation Level</div>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-2">Standard 4-6</h3>
+                    <ul class="space-y-3 mt-4">
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-green-500 mt-0.5" data-icon="lucide:check"></span>
+                            Introduction to Electronics & Circuits
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-green-500 mt-0.5" data-icon="lucide:check"></span>
+                            Basic LED & Switch Projects
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-green-500 mt-0.5" data-icon="lucide:check"></span>
+                            Simple Motor Control
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-green-500 mt-0.5" data-icon="lucide:check"></span>
+                            Introduction to Sensors
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-green-500 mt-0.5" data-icon="lucide:check"></span>
+                            Fun Robot Building Activities
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-green-500 mt-0.5" data-icon="lucide:check"></span>
+                            Team Projects & Creativity
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Standard 7-9 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6">
+                    <div class="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full mb-4">Intermediate Level</div>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-2">Standard 7-9</h3>
+                    <ul class="space-y-3 mt-4">
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-blue-500 mt-0.5" data-icon="lucide:check"></span>
+                            Arduino Programming Basics
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-blue-500 mt-0.5" data-icon="lucide:check"></span>
+                            Sensor Integration Projects
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-blue-500 mt-0.5" data-icon="lucide:check"></span>
+                            Motor Drivers & Control
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-blue-500 mt-0.5" data-icon="lucide:check"></span>
+                            LCD & Display Modules
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-blue-500 mt-0.5" data-icon="lucide:check"></span>
+                            Bluetooth & Wireless Communication
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-blue-500 mt-0.5" data-icon="lucide:check"></span>
+                            Line Following & Obstacle Avoiding Robots
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Standard 10-12 -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6">
+                    <div class="inline-block bg-purple-100 text-purple-700 text-xs font-bold px-3 py-1 rounded-full mb-4">Advanced Level</div>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-2">Standard 10-12</h3>
+                    <ul class="space-y-3 mt-4">
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-purple-500 mt-0.5" data-icon="lucide:check"></span>
+                            Advanced Arduino & ESP32 Programming
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-purple-500 mt-0.5" data-icon="lucide:check"></span>
+                            IoT Cloud Integration
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-purple-500 mt-0.5" data-icon="lucide:check"></span>
+                            Complex Automation Systems
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-purple-500 mt-0.5" data-icon="lucide:check"></span>
+                            AI & Machine Learning Basics
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-purple-500 mt-0.5" data-icon="lucide:check"></span>
+                            Advanced Robotics Projects
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-purple-500 mt-0.5" data-icon="lucide:check"></span>
+                            Competition-Ready Robots
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- College Level -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-3xl p-6">
+                    <div class="inline-block bg-orange-100 text-orange-700 text-xs font-bold px-3 py-1 rounded-full mb-4">Professional Level</div>
+                    <h3 class="text-xl font-semibold text-[#0D0C54] mb-2">College Level</h3>
+                    <ul class="space-y-3 mt-4">
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-orange-500 mt-0.5" data-icon="lucide:check"></span>
+                            Embedded Systems Design
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-orange-500 mt-0.5" data-icon="lucide:check"></span>
+                            Industrial Automation
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-orange-500 mt-0.5" data-icon="lucide:check"></span>
+                            Advanced IoT Applications
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-orange-500 mt-0.5" data-icon="lucide:check"></span>
+                            PCB Design & Fabrication
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-orange-500 mt-0.5" data-icon="lucide:check"></span>
+                            Research & Innovation Projects
+                        </li>
+                        <li class="flex items-start gap-2 text-sm text-[#40406A]">
+                            <span class="iconify w-4 h-4 text-orange-500 mt-0.5" data-icon="lucide:check"></span>
+                            Industry-Ready Skills
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Progressive Learning Path -->
+            <div class="mt-12 bg-[#6145FF]/10 border border-[#6145FF]/20 rounded-2xl p-8 text-center">
+                <h4 class="text-xl font-semibold text-[#0D0C54] mb-3">Progressive Learning Path</h4>
+                <p class="text-[#40406A] max-w-3xl mx-auto">
+                    Our curriculum is carefully designed to match the cognitive abilities and interests of each age group. Students progress from basic concepts to advanced applications, building confidence and skills at every step.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission CTA -->
+    <section id="enroll" class="py-24 bg-[#0A0618] relative overflow-hidden">
+        <div class="absolute inset-0">
+            <!-- 14.jpg: Student Success background -->
+            <img src="https://z-cdn-media.chatglm.cn/files/2b8337eb-9d16-4581-9931-8caabb10a28f.jpg?auth_key=1873342404-cf559beb51964c6ba525ffbe9be18957-0-bf92040093d98364f28cdba447248251" alt="Students Success" class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0A0618] via-[#0A0618]/80 to-[#0A0618]/60"></div>
+        </div>
+        
+        <div class="relative max-w-[1346px] mx-auto px-6">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 bg-[#6145FF]/20 border border-[#6145FF]/30 rounded-full px-4 py-2 mb-6">
+                    <span class="text-2xl">🎓</span>
+                    <!-- Updated text as requested -->
+                    <span class="text-[#B8B1D8] font-medium">Admissions Open 2026-2027</span>
+                </div>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight mb-6">
+                    Start Your <span class="text-gradient">Robotics & IoT</span> Journey Today
+                </h2>
+                <p class="text-[#B8B1D8] text-lg leading-relaxed mb-8">
+                    Limited seats available. Enroll now and get hands-on training with real hardware, expert mentors, and industry-ready skills.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 mb-12">
+                    <a href="tel:+917978309097" class="bg-[#6145FF] hover:bg-[#5035e4] transition-all duration-150 py-4 px-10 rounded-full font-semibold text-center inline-flex items-center justify-center gap-2">
+                        <span class="iconify w-5 h-5" data-icon="lucide:phone"></span>
+                        Enroll Now
+                    </a>
+                    <a href="tel:+917978309097" class="border border-[rgba(151,133,255,0.3)] hover:bg-[#6145FF]/10 hover:border-[#6145FF] transition-all duration-150 py-4 px-10 rounded-full font-semibold text-center inline-flex items-center justify-center gap-2">
+                        <span class="iconify w-5 h-5" data-icon="lucide:phone-call"></span>
+                        +91 7978309097
+                    </a>
+                    <a href="tel:+918984007254" class="border border-[rgba(151,133,255,0.3)] hover:bg-[#6145FF]/10 hover:border-[#6145FF] transition-all duration-150 py-4 px-10 rounded-full font-semibold text-center inline-flex items-center justify-center gap-2">
+                        <span class="iconify w-5 h-5" data-icon="lucide:phone-call"></span>
+                        +91 8984007254
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div>
+                        <div class="text-3xl font-bold text-gradient mb-1">500+</div>
+                        <p class="text-[#B8B1D8] text-sm">Students Trained</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-gradient mb-1">100%</div>
+                        <p class="text-[#B8B1D8] text-sm">Practical Learning</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-gradient mb-1">15+</div>
+                        <p class="text-[#B8B1D8] text-sm">Years Experience</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-bold text-gradient mb-1">100+</div>
+                        <p class="text-[#B8B1D8] text-sm">Projects Built</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Message -->
+    <section class="py-24 bg-[#F8F6FF]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Founder Image -->
+                <div class="relative">
+                    <div class="rounded-[2.5rem] overflow-hidden shadow-2xl">
+                        <img src="https://z-cdn-media.chatglm.cn/files/288dc917-c004-442a-9c8e-4c6e5211b94f.jpg?auth_key=1873346554-c7dcaea735cd4a55b82d3eb6b43d3ab4-0-ab770bcd4271b3f898880f1b557e2d9f" alt="Robotech Conference - Inspiring Technology Education" class="w-full h-auto object-cover">
+                    </div>
+                    <!-- Option "enterprise education and training" deleted as requested -->
+                </div>
+                
+                <div>
+                    <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">A Message from Our Founder</span>
+                    <div class="space-y-6">
+                        <p class="text-[#40406A] leading-relaxed text-lg italic">
+                            "At Robotech Automation, we believe that every child has the potential to become an innovator. Our mission is to ignite that spark of curiosity and provide the tools, knowledge, and guidance needed to turn ideas into reality."
+                        </p>
+                        <p class="text-[#40406A] leading-relaxed">
+                            "We don't just teach robotics and IoT – we nurture problem-solvers, critical thinkers, and future leaders in technology. Through hands-on learning, real projects, and a supportive environment, we prepare students not just for exams, but for life."
+                        </p>
+                        <p class="text-[#40406A] leading-relaxed">
+                            "Join us in this exciting journey of discovery, innovation, and endless possibilities. Let's build the future together, one project at a time."
+                        </p>
+                        <div class="pt-4">
+                            <div class="font-semibold text-[#0D0C54] text-lg">Founder & Lead Mentor</div>
+                            <div class="text-[#6145FF]">Robotech Automation</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Vision, Mission, Values Cards -->
+            <div class="grid md:grid-cols-3 gap-6 mt-16">
+                <!-- Vision -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center shrink-0">
+                            <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:eye"></span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-[#0D0C54] text-lg mb-2">Our Vision</h4>
+                            <p class="text-[#40406A]">To create a generation of tech-savvy innovators who can solve real-world problems using robotics, IoT, and automation technologies.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mission -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center shrink-0">
+                            <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:target"></span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-[#0D0C54] text-lg mb-2">Our Mission</h4>
+                            <p class="text-[#40406A]">To provide accessible, high-quality, hands-on education in robotics and IoT, fostering creativity, innovation, and practical skills in students of all ages.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Values -->
+                <div class="bg-white border border-[rgba(151,133,255,0.2)] rounded-2xl p-6">
+                    <div class="flex items-start gap-4">
+                        <div class="w-12 h-12 bg-[#6145FF]/10 rounded-xl flex items-center justify-center shrink-0">
+                            <span class="iconify w-6 h-6 text-[#6145FF]" data-icon="lucide:heart"></span>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-[#0D0C54] text-lg mb-2">Our Values</h4>
+                            <p class="text-[#40406A]">Innovation, integrity, excellence, and student-centric learning. We believe in nurturing not just technical skills, but also creativity, teamwork, and ethical responsibility.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Activities Section -->
+    <section class="py-24 bg-[#0A0618]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-[#6145FF] font-semibold text-sm tracking-wider uppercase mb-4 block">School Programs</span>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight mb-6">
+                    Bringing <span class="text-gradient">Robotics Education</span> to Schools
+                </h2>
+                <p class="text-[#B8B1D8] leading-relaxed">
+                    We partner with schools to deliver hands-on robotics and IoT training directly to students
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Classroom Teaching -->
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <img src="https://z-cdn-media.chatglm.cn/files/d956aecf-10c8-4630-b763-19db50e40b01.jpg?auth_key=1873346554-d4ed59dc16a64ae4a5cb04a290414c62-0-bff56a2ea43d989b006f9f69d26c7b28" alt="Classroom Teaching Session" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Classroom Training Sessions</h4>
+                        <p class="text-[#B8B1D8] text-sm">Structured learning in school environments with expert instructors</p>
+                    </div>
+                </div>
+
+                <!-- Robot Model Activity -->
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <img src="https://z-cdn-media.chatglm.cn/files/2308f43b-a5cd-4991-9a5b-1fbc75028360.jpg?auth_key=1873346554-477cfb0556404305941a91b4a1f1bb94-0-5cd626852370f74a9d958979d1e10dce" alt="Students with Robot Models" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Hands-on Robot Building</h4>
+                        <p class="text-[#B8B1D8] text-sm">Students engage with real robot models and electronic components</p>
+                    </div>
+                </div>
+
+                <!-- School Exhibition -->
+                <div class="group relative rounded-2xl overflow-hidden">
+                    <img src="https://z-cdn-media.chatglm.cn/files/f055c0f8-8603-43bd-b03e-defc87c5f36d.jpeg?auth_key=1873346554-a645ce95395743b2801695f37b828bc1-0-74dfad8baa7adffb2a995b012f0ccfc2" alt="School Robotics Exhibition" class="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0A0618] to-transparent opacity-80"></div>
+                    <div class="absolute bottom-4 left-4 right-4">
+                        <h4 class="font-semibold text-lg mb-1">Robotics Exhibitions</h4>
+                        <p class="text-[#B8B1D8] text-sm">Showcasing student projects and innovations at school events</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-[#0A0618] pt-24 pb-12 border-t border-[rgba(151,133,255,0.1)]">
+        <div class="max-w-[1346px] mx-auto px-6">
+            <div class="grid lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="lg:col-span-2">
+                    <div class="mb-6">
+                        <span class="text-2xl font-bold tracking-tight block text-purple-500">ROBOTECH AUTOMATION</span>
+                        <span class="text-xs tracking-widest text-orange-500">INSPIRING TECHNOLOGY</span>
+                        <span class="text-xs font-bold tracking-widest text-green-500 block mt-1">EDUCATION, RESEARCH AND TRAINING</span>
+                    </div>
+                    <p class="text-[#B8B1D8] leading-relaxed max-w-md mb-6">
+                        Empowering students with hands-on robotics, IoT, and automation skills for a future-ready career.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-[#9D9DFF]/10 rounded-full flex items-center justify-center hover:bg-[#6145FF]/20 transition-colors">
+                            <span class="iconify w-5 h-5 text-[#B8B1D8]" data-icon="lucide:facebook"></span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-[#9D9DFF]/10 rounded-full flex items-center justify-center hover:bg-[#6145FF]/20 transition-colors">
+                            <span class="iconify w-5 h-5 text-[#B8B1D8]" data-icon="lucide:instagram"></span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-[#9D9DFF]/10 rounded-full flex items-center justify-center hover:bg-[#6145FF]/20 transition-colors">
+                            <span class="iconify w-5 h-5 text-[#B8B1D8]" data-icon="lucide:youtube"></span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-[#9D9DFF]/10 rounded-full flex items-center justify-center hover:bg-[#6145FF]/20 transition-colors">
+                            <span class="iconify w-5 h-5 text-[#B8B1D8]" data-icon="lucide:linkedin"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#about" class="text-[#B8B1D8] hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#courses" class="text-[#B8B1D8] hover:text-white transition-colors">Courses</a></li>
+                        <li><a href="#lab" class="text-[#B8B1D8] hover:text-white transition-colors">Practical Lab</a></li>
+                        <li><a href="#gallery" class="text-[#B8B1D8] hover:text-white transition-colors">Gallery</a></li>
+                        <li><a href="#contact" class="text-[#B8B1D8] hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="font-semibold text-lg mb-6">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <span class="iconify w-5 h-5 text-[#6145FF] mt-0.5" data-icon="lucide:map-pin"></span>
+                            <span class="text-[#B8B1D8]">55-591, NIT Backpost, Bartoli, Rourkela, Odisha</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="iconify w-5 h-5 text-[#6145FF]" data-icon="lucide:phone"></span>
+                            <a href="tel:+917978309097" class="text-[#B8B1D8] hover:text-white transition-colors">+91 7978309097</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="iconify w-5 h-5 text-[#6145FF]" data-icon="lucide:phone"></span>
+                            <a href="tel:+918984007254" class="text-[#B8B1D8] hover:text-white transition-colors">+91 8984007254</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="iconify w-5 h-5 text-[#6145FF]" data-icon="lucide:mail"></span>
+                            <a href="mailto:robotech.automation.rkl@gmail.com" class="text-[#B8B1D8] hover:text-white transition-colors">robotech.automation.rkl@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-[rgba(151,133,255,0.1)] pt-8 text-center">
+                <p class="text-[#B8B1D8] text-sm">
+                    © 2026 Robotech Automation. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Close mobile menu when clicking on links
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
